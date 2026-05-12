@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ayson_Lab6</title>
+        <link rel="stylesheet" href="Ayson_Lab6.css">
+    </head>
+
+    <body>
+        <div class="container">
+        <h2 style="text-align: center; font-size: 25pt;">Inventory Management System</h2>
+
+        <form>
+            <input type="text" id="name" placeholder="Product Name">
+            <input type="number" id="price" placeholder="Price">
+            <input type="number" id="stock" placeholder="Stock Quantity">
+            <button type="button" onclick="addProduct()">Add Product</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                <th>ID</th>
+                <th>Item Name</th>
+                <th>Price</th>
+                <th>Stock</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+        </div>
+
+        <script src="Ayson_Lab6.js"></script>
+    </body>
+</html>
